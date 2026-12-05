@@ -1,2 +1,2 @@
-Hello! This is a TCP file transfer program.
+Hello! This is a UDP file transfer program.
 This file is sent from the server to the client.
